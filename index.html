@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Agriturismo Vedova · Colline del Prosecco (demo)</title><meta name="description" content="Proposta di restyling del sito di Agriturismo Vedova. Demo non ufficiale realizzata da CarlHost."><meta property="og:title" content="Agriturismo Vedova · Colline del Prosecco (demo)"><meta property="og:description" content="Proposta di restyling del sito di Agriturismo Vedova. Demo non ufficiale realizzata da CarlHost."><meta property="og:image" content="img/i05.jpg"><meta name="theme-color" content="#0E241D">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E241D;--bg2:#13302A;--bg3:#1A3D35;--fg:#F4EDE0;--accent:#D9BE6C;--accent2:#C4A653;--on-accent:#10201A;--light:#F4EDE0;--ink:#16201C;--light-accent:#8C6A2A;
+--fd:"Playfair Display",serif;--fb:Manrope,system-ui,sans-serif;--r:4px;--br:2px;--ease:cubic-bezier(.2,0,0,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;background:var(--bg)}
+body{font:400 17px/1.65 var(--fb);color:color-mix(in srgb,var(--fg) 72%,transparent);background:var(--bg);-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}img,svg{display:block}button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1260px;margin:0 auto;padding:0 20px}
+.d{font-family:var(--fd);font-weight:500;text-transform:none;letter-spacing:-.015em;line-height:1.04;color:var(--fg);text-wrap:balance}
+.d em{font-style:italic;color:var(--accent)}
+.h2{font-size:clamp(40px,5.6vw,80px)}
+.kick{display:inline-flex;align-items:center;gap:12px;font:600 12px var(--fb);letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
+.kick::before{content:"";width:26px;height:1.5px;background:currentColor}
+.sub{font-size:clamp(17px,1.5vw,19.5px)}
+.dim{color:color-mix(in srgb,var(--fg) 48%,transparent)}
+.demo-bar{position:relative;z-index:70;background:#000;color:rgb(255 255 255/.62);font-size:13px;text-align:center;padding:9px 16px;line-height:1.4}
+.demo-bar b{color:#fff}.demo-bar a{color:var(--accent);font-weight:600}
+@media (max-width:600px){.demo-bar{font-size:12px;padding:7px 12px}.demo-bar .x{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:var(--br);font:600 15px/1 var(--fb);white-space:nowrap;border:0;cursor:pointer;transition:background-color .16s var(--ease),box-shadow .16s,color .16s,filter .16s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-a{background:var(--accent);color:var(--on-accent);box-shadow:inset 0 1px 0 rgb(255 255 255/.25),0 14px 30px -14px color-mix(in srgb,var(--accent) 80%,transparent)}
+.btn-a:hover{background:var(--accent2)}
+.btn-l{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 30%,transparent);color:var(--fg)}
+.btn-l:hover{box-shadow:inset 0 0 0 1px var(--fg);background:color-mix(in srgb,var(--fg) 6%,transparent)}
+.btn-w{background:#fff;color:#111}.btn-w:hover{filter:brightness(.94)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+/* nav */
+.nav{position:fixed;top:46px;left:50%;translate:-50% 0;z-index:50;width:min(1220px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 20px;border-radius:999px;background:color-mix(in srgb,var(--bg2) 86%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 10%,transparent),0 20px 40px -24px rgb(0 0 0/.5);transition:top .3s var(--ease)}
+.nav.stuck{top:12px}
+.brand{font-family:var(--fd);font-weight:500;text-transform:none;font-size:24px;letter-spacing:-.015em;color:var(--fg);line-height:1}
+.brand small{display:block;font:600 10px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-top:4px}
+.nav-links{display:flex;gap:2px}
+.nav-links a{padding:9px 14px;border-radius:999px;font-size:14.5px;font-weight:500;color:color-mix(in srgb,var(--fg) 70%,transparent);transition:color .16s,background-color .16s}
+.nav-links a:hover{color:var(--fg);background:color-mix(in srgb,var(--fg) 6%,transparent)}
+.nav .btn{padding:12px 18px;font-size:14px}
+.cartn{min-width:20px;height:20px;border-radius:999px;background:#fff;color:#111;font:700 11.5px/20px var(--fb);text-align:center;padding:0 5px;display:none}
+.cartn.on{display:inline-block}
+@media (max-width:980px){.nav-links,.nav .hide-m{display:none}}
+@media (max-width:600px){.nav{top:42px}.nav.stuck{top:10px}.brand{font-size:21px}}
+/* hero split */
+.hero{position:relative;padding:150px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-12%;top:-10%;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 16%,transparent),transparent 65%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(46px,6.4vw,100px)}.hero.full h1,.hero.full .sub{text-shadow:0 2px 28px rgb(0 0 0/.55)}.hero.full::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(0 0 0/.45),transparent 70%);pointer-events:none;z-index:0}.hero.full .wrap{position:relative;z-index:1}
+.hero .sub{max-width:520px;margin:26px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.badges span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:color-mix(in srgb,var(--fg) 6%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 10%,transparent);font-weight:600;font-size:14px;color:var(--fg)}
+.badges svg{width:15px;height:15px;color:var(--accent)}
+.hero-ph{position:relative;justify-self:end;width:100%;max-width:520px}
+.hero-ph .main{aspect-ratio:4/5;border-radius:220px 220px var(--r) var(--r);overflow:hidden;box-shadow:0 50px 90px -40px rgb(0 0 0/.7),0 0 0 1px color-mix(in srgb,var(--fg) 10%,transparent)}
+.hero-ph .main img{width:100%;height:100%;object-fit:cover}
+.chip{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px 12px 12px;border-radius:16px;background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 12%,transparent),0 24px 40px -18px rgb(0 0 0/.6);font-weight:600;font-size:14px;color:var(--fg);animation:bob 6s ease-in-out infinite}
+.chip small{display:block;font-weight:500;font-size:12px;color:color-mix(in srgb,var(--fg) 55%,transparent)}
+.chip .ic{width:40px;height:40px;border-radius:12px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font:700 15px var(--fb);flex:none}
+.chip .ic svg{width:18px;height:18px}
+.chip.c1{left:-36px;top:80px}.chip.c2{right:-18px;bottom:70px;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+/* hero full */
+.hero.full{min-height:100vh;display:flex;align-items:flex-end;padding:150px 0 70px;color:#fff}
+.hero.full .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(0 0 0/.55),rgb(0 0 0/.08) 35%,rgb(0 0 0/.25) 60%,rgb(0 0 0/.82))}
+.hero.full::before{display:none}
+.hero.full .wrap{position:relative;z-index:2;width:100%}
+.hero.full h1{color:#fff;font-size:clamp(56px,9vw,150px)}
+.hero.full .sub{color:rgb(255 255 255/.86)}
+.hero.full .kick{color:#fff}
+.hero.full .badges span{background:rgb(255 255 255/.1);color:#fff;box-shadow:inset 0 0 0 1px rgb(255 255 255/.2)}
+.hero.full .btn-l{color:#fff;box-shadow:inset 0 0 0 1px rgb(255 255 255/.5)}
+@media (max-width:900px){.hero{padding:130px 0 60px}.hero-grid{grid-template-columns:1fr}.hero-ph{justify-self:center;max-width:420px}.chip.c1{left:-6px}.chip.c2{right:-6px}}
+/* marquee */
+.mq{padding:22px 0;overflow:hidden;border-block:1px solid color-mix(in srgb,var(--fg) 10%,transparent);background:var(--bg2)}
+.mq-track{display:flex;gap:40px;width:max-content;animation:mq 46s linear infinite;align-items:center}
+.mq-track span{font-family:var(--fd);font-weight:500;text-transform:none;font-style:italic;font-size:clamp(26px,3vw,42px);white-space:nowrap;color:var(--fg)}
+.mq-track i{width:9px;height:9px;rotate:45deg;background:var(--accent);flex:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pad{padding:clamp(90px,11vw,160px) 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.head p{max-width:440px}
+/* statement */
+.statement{display:grid;grid-template-columns:220px 1fr;gap:clamp(24px,5vw,80px)}
+.statement .side{font:600 12px var(--fb);letter-spacing:.2em;text-transform:uppercase;color:color-mix(in srgb,var(--fg) 45%,transparent);padding-top:14px;border-top:1px solid color-mix(in srgb,var(--fg) 14%,transparent)}
+.fill{font-family:var(--fd);font-weight:500;text-transform:none;font-size:clamp(30px,4.2vw,58px);line-height:1.15;letter-spacing:-.015em;color:var(--fg)}
+.fill .line{background:linear-gradient(to right,var(--fg) 50%,color-mix(in srgb,var(--fg) 16%,transparent) 50%);background-size:200% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;padding-block:.05em}
+@media (max-width:800px){.statement{grid-template-columns:1fr}}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.story-ph{position:relative;height:600px}
+.story-ph img{position:absolute;object-fit:cover;border-radius:var(--r);box-shadow:0 40px 70px -30px rgb(0 0 0/.6)}
+.story-ph .a{left:0;top:0;width:62%;height:76%}
+.story-ph .b{right:0;bottom:0;width:52%;height:60%;border:8px solid var(--bg)}
+.story blockquote{font-family:var(--fd);font-style:italic;font-size:clamp(22px,2.2vw,30px);line-height:1.3;color:var(--fg);margin:24px 0;padding-left:20px;border-left:2px solid var(--accent)}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px}
+.pillars div{padding:18px;border-radius:calc(var(--r) * .7);background:color-mix(in srgb,var(--fg) 5%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 9%,transparent)}
+.pillars b{display:block;font-family:var(--fd);font-weight:500;text-transform:none;font-size:23px;color:var(--fg);margin-bottom:4px;line-height:1.1}
+.pillars span{font-size:14.5px}
+@media (max-width:900px){.story{grid-template-columns:1fr}.story-ph{height:420px}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid color-mix(in srgb,var(--fg) 12%,transparent)}
+.stats div{padding:34px 22px;border-left:1px solid color-mix(in srgb,var(--fg) 12%,transparent)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font-family:var(--fd);font-weight:500;text-transform:none;font-size:clamp(46px,5.4vw,80px);line-height:.95;color:var(--fg)}
+.stats b em{font-style:normal;color:var(--accent)}
+.stats span{display:block;margin-top:10px;font-size:14.5px}
+@media (max-width:860px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div{border-top:1px solid color-mix(in srgb,var(--fg) 12%,transparent)}}
+/* services bento */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.svc{position:relative;overflow:hidden;border-radius:var(--r);background:var(--bg2);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 9%,transparent);padding:28px;display:flex;flex-direction:column;gap:10px;min-height:240px;isolation:isolate;transition:box-shadow .3s}
+.svc:hover{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 55%,transparent)}
+.svc .n{font:600 12px var(--fb);letter-spacing:.2em;color:var(--accent)}
+.svc h3{font-family:var(--fd);font-weight:500;text-transform:none;font-size:clamp(24px,2.2vw,32px);line-height:1.05;color:var(--fg);letter-spacing:-.015em}
+.svc p{font-size:15.5px}
+.svc.ph{justify-content:flex-end;color:rgb(255 255 255/.86)}
+.svc.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:scale 1s var(--ease)}
+.svc.ph:hover img{scale:1.05}
+.svc.ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(0 0 0/0) 30%,rgb(0 0 0/.85))}
+.svc.ph h3{color:#fff}
+.w7{grid-column:span 7;grid-row:span 2;min-height:500px}.w5{grid-column:span 5}.w4{grid-column:span 4}.w6{grid-column:span 6}.w8{grid-column:span 8}.w12{grid-column:span 12}
+@media (max-width:900px){.bento{grid-template-columns:1fr}.w7,.w5,.w4,.w6,.w8,.w12{grid-column:auto;grid-row:auto}.w7{min-height:380px}}
+/* menu */
+.menu-sec{background:var(--light);color:color-mix(in srgb,var(--ink) 70%,transparent);border-radius:calc(var(--r) * 1.4);margin:0 12px}
+.menu-sec .d{color:var(--ink)}.menu-sec .kick{color:var(--light-accent)}
+.menu-sec .d em{color:var(--light-accent)}
+.controls{position:sticky;top:76px;z-index:10;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px;border-radius:18px;background:color-mix(in srgb,var(--light) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 10%,transparent),0 16px 30px -22px rgb(0 0 0/.4);margin-bottom:22px}
+.cats{display:flex;gap:6px;flex-wrap:wrap}
+.cats button,.seg button{border:0;cursor:pointer;padding:10px 14px;border-radius:999px;background:color-mix(in srgb,var(--ink) 6%,transparent);font-weight:600;font-size:14px;color:color-mix(in srgb,var(--ink) 72%,transparent);transition:background-color .2s,color .2s}
+.cats button.on,.seg button.on{background:var(--ink);color:var(--light)}
+.seg{display:flex;gap:4px}
+.search{display:flex;align-items:center;gap:8px;padding:0 14px;border-radius:999px;background:color-mix(in srgb,var(--ink) 6%,transparent);min-width:220px}
+.search input{border:0;background:none;padding:11px 0;width:100%;color:var(--ink)}
+.search input:focus{outline:none}
+.search svg{width:16px;height:16px;flex:none}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.item{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:calc(var(--r) * .75);background:color-mix(in srgb,var(--ink) 4%,var(--light));box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 8%,transparent);transition:box-shadow .2s}
+.item:hover{box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 22%,transparent)}
+.item .tx{flex:1;min-width:0}
+.item .c{font:600 10.5px var(--fb);letter-spacing:.16em;text-transform:uppercase;color:var(--light-accent)}
+.item h3{font-family:var(--fd);font-weight:500;text-transform:none;letter-spacing:-.015em;font-size:22px;line-height:1.1;color:var(--ink);margin-top:2px}
+.item p{font-size:14px;line-height:1.45;margin-top:5px}
+.item .pr{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.item .pr b{font-family:var(--fd);font-weight:500;font-size:22px;color:var(--ink);white-space:nowrap}
+.add{width:38px;height:38px;border-radius:50%;border:0;background:var(--ink);color:var(--light);cursor:pointer;display:grid;place-items:center;transition:background-color .2s}
+.add:hover{background:var(--light-accent)}
+.add svg{width:17px;height:17px}
+.item.pop{animation:pop .35s var(--ease)}@keyframes pop{50%{box-shadow:0 0 0 3px var(--light-accent)}}
+.mnote{margin-top:18px;font-size:14.5px}
+@media (max-width:1050px){.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){.grid{grid-template-columns:1fr}.controls{position:static}.search{min-width:0;flex:1}.menu-sec{margin:0 6px}}
+/* cart */
+.cart{position:fixed;right:16px;bottom:16px;z-index:80;width:min(400px,calc(100% - 32px));max-height:calc(100vh - 32px);display:flex;flex-direction:column;border-radius:22px;background:#151515;color:rgb(255 255 255/.75);box-shadow:inset 0 0 0 1px rgb(255 255 255/.12),0 40px 80px -20px rgb(0 0 0/.8);transform:translateY(calc(100% + 30px));transition:transform .45s var(--ease)}
+.cart.open{transform:none}
+.cart header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid rgb(255 255 255/.1)}
+.cart header b{font-family:var(--fd);font-size:26px;color:#fff;font-weight:500;text-transform:none}
+.cart .xx{width:34px;height:34px;border-radius:50%;border:0;background:rgb(255 255 255/.08);cursor:pointer;display:grid;place-items:center;color:#fff}
+.cart .xx svg{width:15px;height:15px}
+.lines{overflow:auto;padding:6px 20px;flex:1}
+.ln{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid rgb(255 255 255/.08);font-size:14.5px}
+.ln .nm{flex:1;color:#fff;font-weight:600}
+.ln .nm small{display:block;color:rgb(255 255 255/.45);font-weight:500;font-size:12px}
+.qty{display:flex;align-items:center;gap:8px;color:#fff}
+.qty button{width:26px;height:26px;border-radius:50%;border:0;background:rgb(255 255 255/.1);cursor:pointer;color:#fff}
+.ln .p{min-width:60px;text-align:right;color:#fff;font-weight:700}
+.opts{padding:14px 20px;display:grid;gap:10px;border-top:1px solid rgb(255 255 255/.1)}
+.opts .row{display:flex;gap:8px}
+.opts .row button{flex:1;border:0;cursor:pointer;padding:10px;border-radius:12px;background:rgb(255 255 255/.06);font-weight:600;font-size:14px;color:rgb(255 255 255/.75)}
+.opts .row button.on{background:#fff;color:#111}
+.tot{display:flex;justify-content:space-between;align-items:baseline;color:#fff;font-weight:600}
+.tot b{font-family:var(--fd);font-size:30px}
+.warn{font-size:13px;color:#ffb3ae}
+.send{margin:0 20px 20px}.send[disabled]{opacity:.45;cursor:not-allowed}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:calc(var(--r) * .8);transition:scale .9s var(--ease)}
+.gal figure{overflow:hidden;border-radius:calc(var(--r) * .8)}
+.gal figure:hover img{scale:1.05}
+.gal .t{grid-row:span 2}.gal .w{grid-column:span 2}
+@media (max-width:800px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.gal .w{grid-column:span 2}}
+/* chat */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.phone{width:300px;margin:0 auto;border-radius:44px;padding:10px;background:#0c0c0d;box-shadow:inset 0 0 0 1.5px rgb(255 255 255/.08),0 50px 90px -30px rgb(0 0 0/.7)}
+.screen{border-radius:35px;overflow:hidden;background:#EFE7DE;position:relative}
+.island{position:absolute;top:9px;left:50%;translate:-50% 0;width:88px;height:25px;border-radius:99px;background:#000;z-index:2}
+.wa-head{display:flex;align-items:center;gap:10px;padding:44px 14px 12px;background:#075E54;color:#fff}
+.wa-head .av{width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font:700 14px var(--fb)}
+.wa-head b{display:block;font-size:15px;font-weight:600}.wa-head small{font-size:12px;opacity:.8}
+.chat{padding:14px 10px 18px;display:flex;flex-direction:column;gap:7px;min-height:360px}
+.msg{max-width:86%;padding:7px 10px 5px;border-radius:10px;font:400 14px/1.38 system-ui,sans-serif;color:#111;box-shadow:0 1px .5px rgb(0 0 0/.12);opacity:0;translate:0 10px;transition:opacity .45s var(--ease),translate .45s var(--ease)}
+.msg.show{opacity:1;translate:0 0}
+.msg small{display:block;text-align:right;font-size:10.5px;color:#667781;margin-top:1px}
+.me{align-self:flex-end;background:#D9FDD3;border-top-right-radius:3px}.them{align-self:flex-start;background:#fff;border-top-left-radius:3px}
+.steps{list-style:none;display:grid;gap:14px;margin:28px 0 32px}
+.steps li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.steps li b{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:var(--fd);color:var(--fg);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 25%,transparent)}
+.steps strong{display:block;color:var(--fg);font-weight:600}
+@media (max-width:900px){.book{grid-template-columns:1fr}}
+/* places */
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.place{border-radius:var(--r);background:var(--bg2);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 9%,transparent);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:12px}
+.place h3{font-family:var(--fd);font-weight:500;text-transform:none;letter-spacing:-.015em;font-size:clamp(34px,3.6vw,52px);line-height:1;color:var(--fg)}
+.status{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;padding:7px 12px;border-radius:999px;font-weight:700;font-size:13px;background:rgb(59 200 110/.14);color:#36b866}
+.status i{width:8px;height:8px;border-radius:50%;background:#3bc86e;box-shadow:0 0 0 4px rgb(59 200 110/.2)}
+.status.off{background:rgb(226 60 50/.12);color:#e05a50}.status.off i{background:#e05a50;box-shadow:0 0 0 4px rgb(226 60 50/.18)}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid color-mix(in srgb,var(--fg) 10%,transparent);font-size:15px}
+.rows b{color:var(--fg);font-weight:600;text-align:right}
+.place .cta{margin-top:auto;padding-top:6px}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faq details{border-bottom:1px solid color-mix(in srgb,var(--fg) 12%,transparent)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;font-family:var(--fd);font-weight:500;text-transform:none;letter-spacing:-.015em;font-size:clamp(20px,2vw,26px);color:var(--fg);display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{width:30px;height:30px;border-radius:50%;flex:none;display:grid;place-items:center;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 22%,transparent);transition:rotate .3s var(--ease),background-color .3s}
+.faq summary i svg{width:14px;height:14px}
+.faq details[open] summary i{rotate:45deg;background:var(--accent);color:var(--on-accent);box-shadow:none}
+.faq details p{padding:0 0 22px;max-width:640px}
+@media (max-width:900px){.faq-grid{grid-template-columns:1fr;gap:28px}}
+/* final */
+.final{position:relative;text-align:center;padding:clamp(110px,14vw,200px) 20px;overflow:hidden;color:#fff}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.final::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 70% at 50% 50%,rgb(0 0 0/.45),rgb(0 0 0/.82))}
+.final>*:not(img){position:relative;z-index:1}
+.final h2{color:#fff;font-size:clamp(50px,8vw,128px)}
+.final h2 em{color:var(--accent)}
+.final p{max-width:540px;margin:22px auto 34px;color:rgb(255 255 255/.85)}
+.final .cta{justify-content:center}.final .btn-l{color:#fff;box-shadow:inset 0 0 0 1px rgb(255 255 255/.5)}
+footer{padding:54px 0 34px;font-size:14px;color:color-mix(in srgb,var(--fg) 50%,transparent);border-top:1px solid color-mix(in srgb,var(--fg) 10%,transparent)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.foot a{color:var(--accent);font-weight:600}
+.wordmark{font-family:var(--fd);font-weight:500;text-transform:none;font-size:clamp(70px,17vw,260px);line-height:.85;letter-spacing:-.015em;text-align:center;margin-top:40px;color:color-mix(in srgb,var(--fg) 7%,transparent);white-space:nowrap;user-select:none;overflow:hidden}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;background:linear-gradient(#22B86A,#159452);box-shadow:inset 0 1px 0 rgb(255 255 255/.3),0 14px 30px -8px rgb(29 170 97/.6);opacity:0;pointer-events:none;transition:opacity .3s,filter .16s}
+.fab.on{opacity:1;pointer-events:auto}.fab:hover{filter:brightness(1.08)}.fab svg{width:28px;height:28px}
+.has-cart .fab{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.msg{opacity:1;translate:none}}
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 14H5z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></g></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+</svg>
+<div class="demo-bar"><b>Demo di restyling</b> · proposta non ufficiale per Agriturismo Vedova, realizzata da <a href="https://carlhost.com">CarlHost</a><span class="x">. Testi e foto presi dal sito attuale</span>.</div>
+<nav class="nav" id="nav"><a class="brand" href="#top">Agriturismo Vedova<small>Colline del Prosecco · Valdobbiadene</small></a><div class="nav-links"><a href="#chi">Agriturismo</a><a href="#servizi">Esperienze</a><a href="#contatti">Contatti</a><a href="#dove">Dove siamo</a></div><div style="display:flex;gap:8px"><a class="btn btn-l hide-m" href="tel:+393388708880">338 870 8880</a><a class="btn btn-a wa-link" href="#"><svg><use href="#i-wa"/></svg>WhatsApp</a></div></nav><main id="top"><section class="hero"><div class="wrap hero-grid"><div>
+<p class="kick" data-fade>Agriturismo, osteria e camere · Valdobbiadene</p><h1 class="d"><span class="l">Un&#x27;oasi</span> <span class="l">di gusto e pace,</span> <span class="l"><em>tra le colline del Prosecco.</em></span> </h1><p class="sub" data-fade>Ampi spazi, camino e terrazza con vista sul vigneto di proprietà: cucina che unisce tradizione locale e raffinatezza, i vini delle Cantine Vedova e camere per un soggiorno nel relax.</p>
+<div class="cta" data-fade><a class="btn btn-a wa-link" href="#"><svg><use href="#i-wa"/></svg>Prenota su WhatsApp</a><a class="btn btn-l" href="#chi">Scopri l&#x27;agriturismo</a></div><div class="badges" data-fade><span><svg><use href="#i-check"/></svg>Vigneto di proprietà</span><span><svg><use href="#i-check"/></svg>Degustazioni</span><span><svg><use href="#i-check"/></svg>Feste ed eventi</span></div></div>
+<div class="hero-ph" aria-hidden="true"><div class="main"><img src="img/i05.jpg" alt=""></div><div class="chip c1"><span class="ic">5</span><span>Calici in degustazione<small>con i nostri salumi</small></span></div><div class="chip c2"><span class="ic"><svg><use href="#i-wa"/></svg></span><span>Prenota<small>da mercoledì a domenica</small></span></div></div></div></section><div class="mq" aria-hidden="true"><div class="mq-track" id="mq"><span>Prosecco</span><i></i><span>Valdobbiadene</span><i></i><span>Salumi della casa</span><i></i><span>Confetture</span><i></i><span>Degustazioni</span><i></i><span>Camere</span><i></i><span>Eventi</span><i></i></div></div><section class="pad"><div class="wrap statement"><p class="side">La famiglia Vedova</p><p class="fill">La qualità del cibo, i menù ricercati e l&#x27;ospitalità sono da sempre i tratti distintivi della nostra famiglia.</p></div></section><section class="pad" id="chi" style="padding-top:0"><div class="wrap story"><div class="story-ph" data-reveal><img class="a" src="img/i20.jpg" alt="" loading="lazy"><img class="b" src="img/i04.jpg" alt="" loading="lazy"></div><div data-reveal>
+<p class="kick">L&#x27;agriturismo</p><h2 class="d h2">Il luogo più elegante <em>delle tenute Vedova.</em></h2><blockquote>Ideale per una colazione di lavoro, un pranzo conviviale, una cena romantica.</blockquote><p class="sub" style="margin-top:18px">Ampi spazi, camino e una terrazza con vista panoramica sul vigneto di proprietà. I piatti nascono dal connubio tra la tradizione locale e la raffinatezza dei grandi eventi, sempre accompagnati dai vini delle Cantine Vedova. E all&#x27;interno, la piccola osteria rustica e intima.</p><div class="pillars"><div><b>La piccola osteria</b><span>tradizione enogastronomica veneta</span></div><div><b>Le camere</b><span>soggiorni nella quiete delle colline</span></div></div></div></div></section><section style="padding-bottom:clamp(90px,11vw,150px)"><div class="wrap stats" data-reveal><div><b><span data-count="30">30</span><em> €</em></b><span>Degustazione 3 calici con salumi della casa</span></div><div><b><span data-count="5">5</span><em></em></b><span>Giorni di apertura, da mercoledì a domenica</span></div><div><b><span data-count="2">2</span><em></em></b><span>Servizi al giorno, pranzo e cena</span></div><div><b>DOCG<em></em></b><span>Le colline del Prosecco di Valdobbiadene</span></div></div></section><section class="pad" id="servizi" style="padding-top:0"><div class="wrap"><div class="head" data-reveal><div><p class="kick">Cosa ti aspetta</p><h2 class="d h2">Vino, tavola <em>e colline.</em></h2></div></div>
+<div class="bento" data-reveal><article class="svc ph w7"><img src="img/i16.jpg" alt="Il ristorante" loading="lazy"><span class="n">01</span><h3>Il ristorante</h3><p>Pranzo e cena da mercoledì a domenica, giorni festivi compresi.</p></article><article class="svc ph w5"><img src="img/i15.jpg" alt="Degustazioni" loading="lazy"><span class="n">02</span><h3>Degustazioni</h3><p>3 o 5 calici con i salumi di nostra produzione, e visite nel vigneto.</p></article><article class="svc ph w5"><img src="img/i41.jpg" alt="I nostri prodotti" loading="lazy"><span class="n">03</span><h3>I nostri prodotti</h3><p>Vini, insaccati e confetture legati al territorio di Valdobbiadene.</p></article><article class="svc ph w6"><img src="img/i31.jpg" alt="Feste ed eventi" loading="lazy"><span class="n">04</span><h3>Feste ed eventi</h3><p>Battesimi, compleanni e grandi occasioni, dentro e in giardino.</p></article><article class="svc ph w6"><img src="img/i03.jpg" alt="Le camere" loading="lazy"><span class="n">05</span><h3>Le camere</h3><p>Per un soggiorno nel relax più completo.</p></article></div></div></section><section class="pad"><div class="wrap"><div class="head" data-reveal><div><p class="kick">Le tenute</p><h2 class="d h2">Tra i filari, <em>sotto la pergola.</em></h2></div></div><div class="gal" data-reveal><figure class="t"><img src="img/i17.jpg" alt="" loading="lazy"></figure><figure class=""><img src="img/i12.jpg" alt="" loading="lazy"></figure><figure class=""><img src="img/i19.jpg" alt="" loading="lazy"></figure><figure class="t"><img src="img/i40.jpg" alt="" loading="lazy"></figure><figure class=""><img src="img/i43.jpg" alt="" loading="lazy"></figure><figure class=""><img src="img/i13.jpg" alt="" loading="lazy"></figure></div></div></section><section class="pad" id="contatti" style="padding-top:0"><div class="wrap book"><div data-reveal><p class="kick">Prenotazioni</p><h2 class="d h2">Il tuo tavolo <em>tra le colline.</em></h2><p class="sub" style="margin-top:18px">Scrivici su WhatsApp per prenotare pranzo, cena, una degustazione o una camera.</p><ol class="steps"><li><b>1</b><div><strong>Scrivici</strong>giorno, orario e numero di persone</div></li><li><b>2</b><div><strong>Ti confermiamo</strong>la disponibilità</div></li><li><b>3</b><div><strong>Ti aspettiamo</strong>a Valdobbiadene</div></li></ol>
+<div class="cta"><a class="btn btn-a wa-link" href="#"><svg><use href="#i-wa"/></svg>Prenota su WhatsApp</a><a class="btn btn-l" href="tel:+393388708880"><svg><use href="#i-phone"/></svg>338 870 8880</a></div></div>
+<div class="phone" aria-hidden="true"><div class="screen"><div class="island"></div><div class="wa-head"><span class="av">AV</span><div><b>Agriturismo Vedova</b><small>Account aziendale</small></div></div><div class="chat" id="chat"><div class="msg me">Buonasera! Domenica a pranzo in 4, possibilmente in terrazza?<small>18:40</small></div><div class="msg them">Buonasera! Confermato domenica alle 12:30, tavolo in terrazza.<small>18:48</small></div><div class="msg me">Perfetto, grazie!<small>18:49</small></div></div></div></div></div></section><section class="pad" id="dove" style="padding-top:0"><div class="wrap"><div class="head" data-reveal><div><p class="kick">Dove siamo</p><h2 class="d h2">Nel cuore <em>delle colline del Prosecco.</em></h2></div></div><div class="places" data-reveal><article class="place"><h3>Agriturismo Vedova</h3><p>Valdobbiadene (TV), colline del Prosecco</p><div class="rows"><div><span>Lunedì e martedì</span><b>Chiuso</b></div><div><span>Mercoledì - domenica</span><b>Pranzo e cena, festivi aperti</b></div><div><span>Telefono</span><b>338 870 8880</b></div></div><div class="cta"><a class="btn btn-a" href="https://wa.me/393388708880" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a><a class="btn btn-l" href="https://maps.google.com/?q=Agriturismo+Vedova+Valdobbiadene" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Indicazioni</a></div></article></div></div></section><section class="pad" style="padding-top:0"><div class="wrap faq-grid"><div data-reveal><p class="kick">Domande frequenti</p><h2 class="d h2">Hai un <em>dubbio?</em></h2></div><div class="faq" data-reveal><details open><summary>Quando siete aperti?<i><svg><use href="#i-plus"/></svg></i></summary><p>Da mercoledì a domenica a pranzo e a cena, giorni festivi compresi. Lunedì e martedì chiuso.</p></details><details><summary>Quanto costa una degustazione?<i><svg><use href="#i-plus"/></svg></i></summary><p>La degustazione da 3 calici con salumi di nostra produzione, croccante e acqua è di 30 € a persona; c&#x27;è anche quella da 5 calici.</p></details><details><summary>Si può dormire in agriturismo?<i><svg><use href="#i-plus"/></svg></i></summary><p>Sì, abbiamo camere per soggiornare nella tranquillità delle colline.</p></details><details><summary>Si possono portare i cani?<i><svg><use href="#i-plus"/></svg></i></summary><p>No, non sono ammessi.</p></details></div></div></section><section class="final"><img src="img/i31.jpg" alt="" loading="lazy"><p class="kick" style="justify-content:center;color:#fff">Agriturismo Vedova</p><h2 class="d" data-reveal>Un brindisi <em>sulle colline.</em></h2><p class="sub">Valdobbiadene (TV). Da mercoledì a domenica.</p>
+<div class="cta"><a class="btn btn-a wa-link" href="#"><svg><use href="#i-wa"/></svg>Prenota su WhatsApp</a><a class="btn btn-l" href="tel:+393388708880"><svg><use href="#i-phone"/></svg>338 870 8880</a></div></section></main><footer><div class="wrap"><div class="foot"><span>Agriturismo Vedova · Valdobbiadene (TV)</span><span>Demo di restyling non ufficiale, realizzata da <a href="https://carlhost.com">CarlHost</a></span></div><div class="wordmark" aria-hidden="true">Agriturismo Vedova</div></div></footer>
+<a class="fab wa-link" id="fab" href="#" aria-label="Scrivi su WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script><script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+const S = {"wa": "393388708880", "wa_msg": "Buonasera, vorrei prenotare all'Agriturismo Vedova.", "short": "Agriturismo Vedova", "menu": null};
+const waUrl = (t, n) => "https://wa.me/" + (n || S.wa) + "?text=" + encodeURIComponent(t);
+document.querySelectorAll(".wa-link").forEach(a => { a.href = waUrl(a.dataset.msg || S.wa_msg); a.target = "_blank"; a.rel = "noopener"; });
+const $ = id => document.getElementById(id);
+const nav = $("nav"), fab = $("fab");
+addEventListener("scroll", () => { nav.classList.toggle("stuck", scrollY > 30); fab && fab.classList.toggle("on", scrollY > innerHeight * .8); }, { passive: true });
+const mq = $("mq"); if (mq) mq.innerHTML += mq.innerHTML;
+// live open status (Europe/Rome)
+function nowRome() { const p = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Rome", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date()); const wd = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.find(x => x.type === "weekday").value]; return { d: wd, m: (+p.find(x => x.type === "hour").value % 24) * 60 + +p.find(x => x.type === "minute").value }; }
+const fmt = x => String(Math.floor(x / 60)).padStart(2, "0") + ":" + String(x % 60).padStart(2, "0");
+document.querySelectorAll("[data-hours]").forEach(el => {
+  const h = JSON.parse(el.dataset.hours), { d, m } = nowRome(), today = h[d] || [];
+  const open = today.some(([a, b]) => m >= a && m < (b < a ? b + 1440 : b)) || (h[(d + 6) % 7] || []).some(([a, b]) => b < a && m < b);
+  const next = today.find(([a]) => a > m);
+  const st = el.querySelector(".status"); if (!st) return; st.classList.toggle("off", !open);
+  st.lastElementChild.textContent = open ? "Aperto ora" : next ? "Apre alle " + fmt(next[0]) : "Chiuso ora";
+});
+// chat
+const msgs = [...document.querySelectorAll("#chat .msg")];
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (msgs.length) { if (reduce) msgs.forEach(m => m.classList.add("show")); else new IntersectionObserver((es, io) => { if (es[0].isIntersecting) { msgs.forEach((m, i) => setTimeout(() => m.classList.add("show"), 300 + i * 1000)); io.disconnect(); } }, { threshold: .3 }).observe($("chat")); }
+// menu
+if (S.menu && S.menu.items.length) {
+  const M = S.menu, SZ = M.sizes || null; let size = 0, cat = "Tutto", q = "";
+  const eur = v => v.toFixed(2).replace(".", ",") + " €";
+  const cats = ["Tutto", ...new Set(M.items.map(i => i.c))];
+  $("cats").innerHTML = cats.map(c => `<button type="button" class="${c === cat ? "on" : ""}" data-c="${c}">${c}</button>`).join("");
+  $("cats").onclick = e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.c; [...$("cats").children].forEach(x => x.classList.toggle("on", x === b)); render(); };
+  if (SZ) $("seg").onclick = e => { const b = e.target.closest("button"); if (!b) return; size = +b.dataset.s; [...$("seg").children].forEach(x => x.classList.toggle("on", x === b)); render(); };
+  $("q").oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
+  const price = it => Array.isArray(it.p) ? it.p[Math.min(size, it.p.length - 1)] : it.p;
+  function render() {
+    const list = M.items.map((it, i) => ({ ...it, i })).filter(it => (cat === "Tutto" || it.c === cat) && (!q || (it.n + " " + (it.d || "")).toLowerCase().includes(q)));
+    $("grid").innerHTML = list.length ? list.map(it => `<article class="item" data-i="${it.i}"><div class="tx"><span class="c">${it.c}${SZ && Array.isArray(it.p) && it.p.length > 1 ? " · " + SZ[size] : ""}</span><h3>${it.n}</h3>${it.d ? `<p>${it.d}</p>` : ""}</div><div class="pr">${it.p != null ? `<b>${eur(price(it))}</b>` : ""}${M.order && it.p != null ? `<button class="add" type="button" aria-label="Aggiungi ${it.n}"><svg><use href="#i-plus"/></svg></button>` : ""}</div></article>`).join("") : `<p style="grid-column:1/-1;text-align:center;padding:30px">Nessun risultato.</p>`;
+  }
+  render();
+  if (M.order) {
+    document.body.classList.add("has-cart");
+    const cart = new Map(); let mode = "ritiro";
+    $("grid").onclick = e => { const b = e.target.closest(".add"); if (!b) return; const el = b.closest(".item"), it = M.items[+el.dataset.i]; const s = SZ && Array.isArray(it.p) && it.p.length > 1 ? size : -1; const k = el.dataset.i + "|" + s; const c = cart.get(k) || { it, s, q: 0 }; c.q++; cart.set(k, c); el.classList.remove("pop"); void el.offsetWidth; el.classList.add("pop"); draw(); if ([...cart.values()].reduce((a, c) => a + c.q, 0) === 1) $("cart").classList.add("open"); };
+    const pr = c => (Array.isArray(c.it.p) ? c.it.p[Math.max(c.s, 0)] : c.it.p);
+    const sub = () => [...cart.values()].reduce((a, c) => a + pr(c) * c.q, 0);
+    function draw() {
+      const n = [...cart.values()].reduce((a, c) => a + c.q, 0);
+      $("cartN").textContent = n; $("cartN").classList.toggle("on", n > 0);
+      $("lines").innerHTML = n ? [...cart.entries()].map(([k, c]) => `<div class="ln"><span class="nm">${c.it.n}<small>${c.it.c}${c.s >= 0 ? " · " + SZ[c.s] : ""}</small></span><span class="qty"><button type="button" data-k="${k}" data-d="-1">−</button>${c.q}<button type="button" data-k="${k}" data-d="1">+</button></span><span class="p">${eur(pr(c) * c.q)}</span></div>`).join("") : `<p style="padding:18px 0;color:rgb(255 255 255/.45)">Il carrello è vuoto.</p>`;
+      const dv = mode === "consegna" ? (M.delivery_fee || 0) : 0, s = sub();
+      $("tot").textContent = eur(s + (n ? dv : 0));
+      const low = mode === "consegna" && M.min_delivery && s < M.min_delivery;
+      $("warn").hidden = !(low && n); $("send").disabled = !n || low;
+    }
+    $("lines").onclick = e => { const b = e.target.closest("button[data-k]"); if (!b) return; const c = cart.get(b.dataset.k); c.q += +b.dataset.d; if (c.q <= 0) cart.delete(b.dataset.k); draw(); };
+    $("mode") && ($("mode").onclick = e => { const b = e.target.closest("button"); if (!b) return; mode = b.dataset.m; [...$("mode").children].forEach(x => x.classList.toggle("on", x === b)); draw(); });
+    $("openCart").onclick = () => { $("cart").classList.add("open"); if (!cart.size) $("menu").scrollIntoView({ behavior: "smooth" }); };
+    $("closeCart").onclick = () => $("cart").classList.remove("open");
+    $("send").onclick = () => {
+      const rows = [...cart.values()].map(c => `• ${c.q}x ${c.it.n}${c.s >= 0 ? " (" + SZ[c.s] + ")" : ""} – ${eur(pr(c) * c.q)}`);
+      const dv = mode === "consegna" ? (M.delivery_fee || 0) : 0;
+      window.open(waUrl(`Ciao ${S.short}! Vorrei ordinare:\n${rows.join("\n")}\n\n${mode === "consegna" ? "Consegna a domicilio" + (dv ? " (+" + eur(dv) + ")" : "") + "\nIndirizzo: " : "Ritiro\nOrario: "}\nTotale: ${eur(sub() + dv)}`), "_blank", "noopener");
+    };
+    draw();
+  }
+}
+if (window.gsap) {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  document.fonts.ready.then(() => {
+    gsap.matchMedia().add({ motion: "(prefers-reduced-motion: no-preference)", desktop: "(min-width:769px)" }, ctx => {
+      const { motion, desktop } = ctx.conditions;
+      if (!motion) { document.querySelectorAll(".fill").forEach(e => e.style.color = "var(--fg)"); return; }
+      if (desktop && window.Lenis) {
+        const lenis = new Lenis({ lerp: .1, smoothWheel: true, prevent: n => n.closest && n.closest(".cart") });
+        lenis.on("scroll", ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+        document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => { const t = document.querySelector(a.getAttribute("href")); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -80 }); } }));
+      }
+      gsap.from(".hero h1 .l", { y: 60, opacity: 0, duration: 1.2, ease: "expo.out", stagger: .1, delay: .1 });
+      gsap.from(".hero [data-fade]", { y: 24, opacity: 0, duration: .9, ease: "power3.out", stagger: .08, delay: .35 });
+      gsap.from(".hero-ph .main", { y: 70, opacity: 0, duration: 1.3, ease: "power3.out", delay: .3 });
+      gsap.from(".chip", { scale: .7, opacity: 0, duration: .9, ease: "back.out(1.5)", stagger: .15, delay: 1 });
+      if (document.querySelector(".hero.full .bg")) { gsap.from(".hero.full .bg", { opacity: 0, duration: 1.6 }); gsap.to(".hero.full .bg", { yPercent: 12, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } }); }
+      gsap.utils.toArray("[data-reveal]").forEach(g => gsap.from(g.children.length > 1 ? g.children : g, { y: 40, opacity: 0, duration: .95, ease: "power3.out", stagger: .07, scrollTrigger: { trigger: g, start: "top 86%" } }));
+      gsap.utils.toArray(".fill").forEach(el => SplitText.create(el, { type: "lines", linesClass: "line", autoSplit: true, onSplit: self => { const tl = gsap.timeline({ defaults: { ease: "none" }, scrollTrigger: { trigger: el, start: "top 80%", end: "bottom 45%", scrub: .5 } }); self.lines.forEach(l => tl.to(l, { backgroundPosition: "0% 0", duration: 1 })); return tl; } }));
+      gsap.utils.toArray("[data-count]").forEach(el => { const end = +el.dataset.count, o = { v: 0 }; gsap.to(o, { v: end, duration: 2, ease: "power2.out", scrollTrigger: { trigger: el, start: "top 88%" }, onUpdate: () => el.textContent = Math.round(o.v).toLocaleString("it-IT") }); });
+      gsap.to(".final img", { scale: 1.08, ease: "none", scrollTrigger: { trigger: ".final", start: "top bottom", end: "bottom top", scrub: true } });
+    });
+  });
+}
+</script></body></html>
